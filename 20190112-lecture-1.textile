@@ -1,0 +1,17 @@
+package lecture20190112;
+
+public class Lecture1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		/*
+		 ㅁㅁㅁㅁ
+		 ㅊㅊㅊㅊ
+		 ㅌㅌㅌ
+		 */
+		//이 부분을 주석처리 해서 프로그램이 작동되게 해 보세요.
+		System.out.println("Hello World");
+
+	}
+
+}
